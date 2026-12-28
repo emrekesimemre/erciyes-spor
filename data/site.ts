@@ -20,7 +20,8 @@ export const club = {
   // TODO: Doğrudan maps.app.goo.gl linkiyle değiştirilecek.
   maps: "https://www.google.com/maps/search/?api=1&query=Erciyes+Spor+Kul%C3%BCb%C3%BC+Kuruk%C3%B6pr%C3%BC+33036+Seyhan+Adana",
   rating: "5,0",
-  reviews: 5,
+  // TODO: İstenirse canlı yorum sayısı arttığında tekrar görünür yapılabilir
+  reviewCount: 5,
   timeZone: "Europe/Istanbul",
   holidayNote: "Resmî tatillerde saatler değişebilir.",
   // TODO: İş hanı içindeki kapı tarifini doğrula.
@@ -65,6 +66,14 @@ export const branches = [
     description: "Taekwondo, özellikle hızlı ve kontrollü tekme teknikleriyle öne çıkan bir dövüş sanatıdır. Dönüşlerde dengeyi korumak için esneklik ve koordinasyon birlikte çalışılır.",
     focus: ["Tekme tekniği", "Esneklik", "Denge"],
   },
+];
+
+// TODO: Dayıdan onaylı kuruluş yılı/madalya sayısı gelince Antrenör & Başarılar bölümüne sabit istatistik kartı eklenecek; şerit kısa ritmik etiketlerle kalabilir
+export const marqueeItems = [
+  ...branches.map(({ name }) => name.toUpperCase()),
+  `${club.district}, ${club.city}`.toLocaleUpperCase("tr-TR"),
+  club.building.toLocaleUpperCase("tr-TR"),
+  `GOOGLE ${club.rating}`,
 ];
 
 export function whatsappLink(branch?: string) {

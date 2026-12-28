@@ -4,6 +4,7 @@ import {
 } from "lucide-react";
 import { CallLink, ChatLink } from "@/components/Actions";
 import { BranchShowcase } from "@/components/BranchShowcase";
+import { MarqueeStrip } from "@/components/MarqueeStrip";
 import { FAQ } from "@/components/FAQ";
 import { OpeningHours, OpenStatusBadge } from "@/components/OpenStatusBadge";
 import { AccentLine, Reveal, SummaryCard } from "@/components/Reveal";
@@ -37,9 +38,15 @@ const schema = {
 function Rating({ summary = false }: { summary?: boolean }) {
   return (
     <span className="rating">
-      {!summary && "Google "}{club.rating}
-      <Star aria-label="yıldız" size={19} className="fill-amber-400 text-amber-400" />
-      <span>{summary ? `·  ${club.reviews} Yorum` : `(${club.reviews} yorum)`}</span>
+      <span className="stat-label">{summary ? "Google" : "Google Puanı"}</span>
+      <span className="flex items-center gap-2 font-bold">
+        <span className="sr-only">5 üzerinden </span>{club.rating}
+        <span aria-hidden="true" className="flex gap-0.5 text-amber-400">
+          {Array.from({ length: 5 }, (_, index) => (
+            <Star key={index} size={16} fill="currentColor" />
+          ))}
+        </span>
+      </span>
     </span>
   );
 }
@@ -69,7 +76,7 @@ function Hero() {
           <div className="summary-heading">Kulüp Özeti<span className="slashes" aria-hidden /></div>
           <a href={club.maps} className="stat">
             <MessageSquareText aria-hidden />
-            <div><span className="stat-label">Google</span><Rating summary /></div>
+            <Rating summary />
             <ArrowUpRight size={18} aria-hidden />
           </a>
           <a className="stat" href="#program">
@@ -175,6 +182,7 @@ export default function Home() {
     <main id="icerik">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />
       <Hero />
+      <MarqueeStrip />
       <section id="branslar" className="section wrap">
         <Reveal><BranchShowcase /></Reveal>
       </section>
