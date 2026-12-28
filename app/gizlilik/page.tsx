@@ -15,7 +15,8 @@ export default function Privacy() {
       <h1>Gizlilik ve Çerez Politikası</h1>
       <article className="paper copy">
         <h2>Çerezler ve analiz</h2>
-        <p>Bu önizleme sitesi çerez kullanmaz. Sitede analiz aracı, reklam takibi veya kişisel bilgi isteyen bir form bulunmaz. Siteyi sunan altyapı sağlayıcısı, bağlantı sırasında IP adresi gibi teknik verileri işleyebilir.</p>
+        <p>Site Vercel üzerinde yayımlandığında ziyaretçi sayısını ve sayfa görüntülemelerini ölçmek için Vercel Web Analytics kullanılır. Bu ölçüm çerez kullanmaz. Ayrıntılar için <a className="underline" href="https://vercel.com/docs/analytics/privacy-policy">Vercel Web Analytics gizlilik açıklamasını</a> inceleyebilirsiniz.</p>
+        <p className="mt-4">Sitede reklam takibi veya kişisel bilgi isteyen bir form bulunmaz. Siteyi sunan altyapı sağlayıcısı, bağlantı sırasında IP adresi gibi teknik verileri işleyebilir.</p>
         <h2>Telefon ve dış bağlantılar</h2>
         <p>Arama bağlantısı telefon uygulamanızı açar. WhatsApp ve Google Haritalar bağlantıları sizi ilgili hizmete yönlendirir. Bu hizmetlerde kendi gizlilik ve çerez politikaları geçerlidir. Hazır bir WhatsApp mesajını göndermeden önce düzenleyebilirsiniz.</p>
         <h2>KVKK kapsamında iletişim</h2>

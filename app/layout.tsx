@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import { Barlow_Condensed, Inter } from "next/font/google";
 import { Header } from "@/components/Header";
 import { MotionProvider } from "@/components/Reveal";
@@ -52,6 +53,9 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           </footer>
           <nav className="mobile-actions md:hidden" aria-label="Hızlı iletişim"><CallLink /><ChatLink /></nav>
         </MotionProvider>
+        {process.env.VERCEL === "1" && (
+          <Script src="/_vercel/insights/script.js" strategy="afterInteractive" />
+        )}
       </body>
     </html>
   );
