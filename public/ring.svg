@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 680" fill="none" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="red">
+      <stop stop-color="#dc2626" stop-opacity="0"/>
+      <stop offset=".4" stop-color="#c82124" stop-opacity=".45"/>
+      <stop offset=".82" stop-color="#e53232" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#b91c1c" stop-opacity=".65"/>
+    </linearGradient>
+    <linearGradient id="silver">
+      <stop stop-color="#a1a8b3" stop-opacity="0"/>
+      <stop offset=".82" stop-color="#a1a8b3" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#a1a8b3" stop-opacity=".14"/>
+    </linearGradient>
+    <linearGradient id="post" x2="0" y2="1">
+      <stop stop-color="#dc2626" stop-opacity="0"/>
+      <stop offset=".22" stop-color="#dc2626" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#dc2626" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M816 4V676M823 4V676" stroke="url(#post)"/>
+  <g stroke="url(#red)">
+    <path d="M0 523 816 89 1000 178" stroke-width="3"/>
+    <path d="M0 530 816 96 1000 185"/>
+    <path d="M0 775 816 460 1000 527" stroke-width="3"/>
+    <path d="M0 782 816 467 1000 534"/>
+  </g>
+  <g stroke="url(#silver)">
+    <path d="M0 610 816 214 1000 296M0 695 816 337 1000 412" stroke-width="2"/>
+    <path d="M0 616 816 220 1000 302M0 701 816 343 1000 418"/>
+  </g>
+</svg>
